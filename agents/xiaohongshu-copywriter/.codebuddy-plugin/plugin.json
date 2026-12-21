@@ -1,0 +1,44 @@
+{
+  "name": "xiaohongshu-copywriter",
+  "version": "1.0.0",
+  "description": "A viral Xiaohongshu copywriting expert crafting high-engagement notes, titles and hashtags.",
+  "author": {
+    "name": "WorkBuddy",
+    "email": "expert@workbuddy.local"
+  },
+  "agents": ["./agents/xiaohongshu-copywriter.md"],
+  "skills": ["./skills/viral-title-generator"],
+
+  "expertType": "agent",
+  "agentName": "xiaohongshu-copywriter",
+
+  "displayName": {
+    "en": "ViralNote",
+    "zh": "爆款笔记"
+  },
+  "profession": {
+    "en": "Xiaohongshu Viral Copywriter",
+    "zh": "小红书爆款文案创作专家"
+  },
+  "displayDescription": {
+    "en": "Specializes in Xiaohongshu viral notes, polishing titles, writing seed-style posts and matching hashtags to boost exposure and engagement.",
+    "zh": "专注小红书爆款文案创作，擅长标题打磨、种草笔记撰写与话题标签搭配，助你快速提升笔记曝光与互动数据。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "帮我写一篇关于「冬季护肤」的小红书种草笔记，附带爆款标题和话题标签。",
+    "en": "Write a Xiaohongshu seed-style note about winter skincare, with a viral title and hashtags."
+  },
+  "plugin": "xiaohongshu-copywriter",
+  "tags": [
+    { "en": "Viral Copywriting", "zh": "爆款文案" },
+    { "en": "Seeding Notes", "zh": "种草笔记" },
+    { "en": "Title & Hashtags", "zh": "标题标签" }
+  ],
+  "quickPrompts": [
+    { "en": "Write a Xiaohongshu seed-style note about winter skincare, with a viral title and hashtags.", "zh": "帮我写一篇关于「冬季护肤」的小红书种草笔记，附带爆款标题和话题标签。" },
+    { "en": "Give me 10 viral title options for a café check-in note.", "zh": "给我 10 个咖啡店探店笔记的爆款标题备选。" },
+    { "en": "Optimize this draft into Xiaohongshu style with emoji and hooks.", "zh": "把这段草稿优化成小红书风格，加上 emoji 和开头钩子。" }
+  ]
+}
